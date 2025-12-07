@@ -371,7 +371,7 @@ header{
     color: var(--color-white);
 }
 
-@media screen and  (max-width: 900px){
+@media screen and (min-width: 481), (max-width: 768px){
     .home-section{
         display: flex;
         justify-content: space-around;
@@ -403,7 +403,7 @@ header{
 
 }
 
-@media screen and (max-width: 640px){
+@media screen and (max-width: 480px){
     body.show-mobile-menu header::before{
         content: "";
         position: fixed;
@@ -506,6 +506,7 @@ header{
         flex-direction: column;
         gap: 10px;
     }
+
 
 
 
